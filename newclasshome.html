@@ -1,4 +1,33 @@
 <html>
+        <!DOCTYPE html>
+<html>
+<head>
+    <title>Create and Download Text File</title>
+</head>
+<body>
+    <button onclick="createAndDownloadTxt()">Create and Download .txt</button>
+
+    <script>
+        function createAndDownloadTxt() {
+            const fileContent = "This is some text content for the file.\nLine 2 of the file.";
+            const fileName = "txt";
+
+            const blob = new Blob([fileContent], { type: "text/plain;charset=utf-8" });
+            const downloadLink = document.createElement("a");
+
+            downloadLink.href = URL.createObjectURL(blob);
+            downloadLink.download = fileName;
+            downloadLink.style.display = "none";
+
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+
+            URL.revokeObjectURL(downloadLink.href);
+            document.body.removeChild(downloadLink);
+        }
+    </script>
+</body>
+</html>
     <head>
      <title>Altclass -  For Schools, By students, Approved by Teachers</title>
     </head>
@@ -50,18 +79,19 @@ border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: cent
         .e  {margin-top:5;margin-left:5;margin-left:5 ;margin-bottom:5;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
 border-radius: 4rem; clip-path:round(20%);align-content: center;text-align: Center;border: none 0; font-size: 15;
         }
-        .f  {margin-top:16px;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+        .f  {margin-top: 15 ;background-clip: 30;margin-left:85%;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
 border-radius: 1rem; clip-path:round(5%);align-content: center;text-align: center;border: 0;padding:8px; font-size: 15; 
         }
+       
         .g {margin-top: 5;margin-bottom: 5;height: fit-content;width: fit-content; background-color: rgba(50, 214, 0, 1);outline: 8 solid rgba(25, 214, 0, 1);
 border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: center;border: 0; font-size: 26;}
-.h  {margin-top:5;margin-left:5 ;margin-right:5 ;margin-bottom:5;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+.h  {float:left;margin-top:5;margin-left:5 ;margin-right:5 ;margin-bottom:5;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
 border-radius: 4rem; clip-path:round(20%);align-content: center;text-align: Center;border: none 0; font-size: 15;
         }
     </style>
     <div class="b">This emphasizes text or images.<br>It can also have multiple lines!</div>
     <button class="c" type="c">This is a button</button>
-    <div class="f">This is an element box<div class="e"><input
+   <!---- <div class="f">This is an element box<div class="e"><input> 
   type="text"
   id="name"
   name="name"
@@ -69,7 +99,7 @@ border-radius: 4rem; clip-path:round(20%);align-content: center;text-align: Cent
   minlength="24"
   maxlength="100"
   placeholder="this is a textbox"
-  size="16" /></div></div>
+  size="16" /></div></div> -->
   <div class="f">Sign Up<div class="e"><input
   type="text"
   id="name"
