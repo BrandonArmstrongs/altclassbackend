@@ -1,0 +1,160 @@
+<html>
+    <head>
+     <title>Altclass -  For Schools, By students, Approved by Teachers</title>
+    </head>
+     <script>
+          function doGet() {
+      return HtmlService.createHtmlOutputFromFile('Index');
+    }
+       </script> 
+      <form action="signup.txt" method="get">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <button type="submit">Sign Up</button>
+    </form>
+    $> mysql --help
+
+    <!-- Log-in Form -->
+    <form action="/login" method="POST">
+        <label for="username_login">Username/Email:</label>
+        <input type="text" id="username_login" name="username_login" required>
+        <label for="password_login">Password:</label>
+        <input type="password" id="password_login" name="password_login" required>
+        <button type="submit">Log In</button>
+    </form>
+
+
+<body>
+      
+</body>
+<script>
+   </script>
+   <html>   
+    <style>
+        .a {margin-left: 50; margin-right: 550;
+        }
+        .b {margin-bottom:50;margin-left:50;margin-right:50;height:180;width: 250; background-color: rgb(145, 198, 255);outline-color:rgb(109, 192, 255);outline: 8px inset #7676ff;
+border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: center;border: 3; font-size: 15;
+        }
+        .c  {height: fit-content;width: fit-content; background-color: rgb(255, 0, 0);outline: 8px solid #ff0000;
+border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: center;border: 0; font-size: 15;
+        }
+        .c:hover  {height: fit-content;width: fit-content; background-color: rgb(214, 0, 0);outline: 10 solid rgb(214,0,0);
+border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: center;border: 0; font-size: 15; }
+         .d {height: 160;width: min-content; background-color: rgb(255, 0, 0);outline-color:rgb(0, 0, 255);outline-width: 1; border-radius: 5%;align-content: center;text-align: center;border: 3; font-size: 25;
+        }
+        .e  {margin-top:5;margin-left:5;margin-left:5 ;margin-bottom:5;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+border-radius: 4rem; clip-path:round(20%);align-content: center;text-align: Center;border: none 0; font-size: 15;
+        }
+        .f  {margin-top:16px;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+border-radius: 1rem; clip-path:round(5%);align-content: center;text-align: center;border: 0;padding:8px; font-size: 15; 
+        }
+        .g {margin-top: 5;margin-bottom: 5;height: fit-content;width: fit-content; background-color: rgba(50, 214, 0, 1);outline: 8 solid rgba(25, 214, 0, 1);
+border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: center;border: 0; font-size: 26;}
+.h  {margin-top:5;margin-left:5 ;margin-right:5 ;margin-bottom:5;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+border-radius: 4rem; clip-path:round(20%);align-content: center;text-align: Center;border: none 0; font-size: 15;
+        }
+    </style>
+    <div class="b">This emphasizes text or images.<br>It can also have multiple lines!</div>
+    <button class="c" type="c">This is a button</button>
+    <div class="f">This is an element box<div class="e"><input
+  type="text"
+  id="name"
+  name="name"
+  required="y"
+  minlength="24"
+  maxlength="100"
+  placeholder="this is a textbox"
+  size="16" /></div></div>
+  <div class="f">Sign Up<div class="e"><input
+  type="text"
+  id="name"
+  name="name"
+  required="y"
+  minlength="1"
+  maxlength="100"
+  placeholder="First Name"
+  size="20" 
+  /></div><div class="h"><input
+  type="text"
+  id="name"
+  name="name"
+  required="y"
+  minlength="1"
+  maxlength="100"
+  placeholder="Last Name"
+  size="20" 
+  /></div><div class="h"><input
+  type="text"
+  id="name"
+  name="name"
+  required="y"
+  minlength="21"
+  maxlength="100"
+  placeholder="School Email"
+  size="20" 
+  /></div><div class="h"><input
+  type="text"
+  id="name"
+  name="name"
+  required="y"
+  minlength="6"
+  maxlength="30"
+  placeholder="Password (min 6 characters)"
+  size="20" 
+  /></div><div class="h"><input
+  type="text"
+  id="name"
+  name="name"
+  required="y"
+  minlength="6"
+  maxlength="30"
+  placeholder="testing key"
+  size="20" 
+  /></div> 
+  <script>
+        window.addEventListener("load", (event) => {
+   $("#show").val('send');
+});
+  </script>
+  <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  $("#show").click(function(){
+      $("#click").slideToggle();
+      if($("#show").val() == 'send')    {
+        $("#show").val('hide');
+      }else {
+       if($("#show").val() == 'show')    {
+        $("#show").val('hide');
+      }else {
+      }$("#show").val('send');
+ } });
+});
+</script>
+<style>
+#click{
+display:none;}
+</style>
+</head>
+<body>
+<input class="g" type="button" value="Show" id="show" />
+<p id="click">Sent a request to sign up.<br> Please wait until granted access.<br> Sending more will result in failure.<br> (or possible ban)</p>
+
+
+
+
+  
+</div></div>    
+<script>
+      { 
+        $("#h").val( src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2")
+      }
+       </script>
+<div><p id="h"></p></div>
+</body>
+</html>
