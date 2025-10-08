@@ -7,7 +7,7 @@
 <!DOCTYPE html>
 <html>
 <body>
-   <h1>"<value="Currentyear" id="$currentYear">"</h1>
+   
 
 </body>
 </html>
@@ -27,7 +27,7 @@
     <style>
         .a {margin-left: 50; margin-right: 550;
         }
-        .b {margin-bottom:50;float:top;margin-left:50;margin-right:50;height:180;width: 250; background-color: rgb(145, 198, 255);outline-color:rgb(109, 192, 255);outline: 8px inset #7676ff;
+        .b {float:left;margin-left:50px;margin-right:50px;margin-top: 50px;height:180;width: 250; background-color: rgb(145, 198, 255);outline-color:rgb(109, 192, 255);outline: 8px inset #7676ff;
 border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: center;border: 3; font-size: 15;
         }
         .c  {height: fit-content;width: fit-content; background-color: rgb(255, 0, 0);outline: 8px solid #ff0000;
@@ -40,16 +40,24 @@ border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: cent
         .e  {float:right;margin-top:5;margin-left:5;margin-left:5 ;margin-bottom:5;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
 border-radius: 4rem; clip-path:round(20%);align-content: center;text-align: Center;border: none 0; font-size: 15px;
         }
-        .f  {float:right;margin-top: 3px ;margin-left:5px;margin-right:5px;margin-bottom:3px;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+        .f  {float:bottom;margin-top: 3px ;margin-left:5px;margin-right:5px;margin-bottom:3px;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
 border-radius: 1rem; clip-path:round(5%);align-content: center;text-align: center;border: 0;padding:8px; font-size: 20px; 
         }
-        .i  {margin-top: 0% ;margin-left:0%;margin-right:1%;height: fit-content;width:99%;height:fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+        .j  {float:right;margin-top: 3px ;margin-left:5px;margin-right:5px;margin-bottom:3px;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+border-radius: 1rem; clip-path:round(5%);align-content: center;text-align: center;border: 0;padding:8px; font-size: 20px; 
+        }
+        .i  {float:none;margin-top: 0% ;margin-left:0%;margin-right:1%;width:99%;height:fit-content; background-color: rgb(0, 73, 255);outline: 4px solid #000000;
 border-radius: 1rem; clip-path:round(5%);align-content: center;text-align: center;border: 0;padding:8px; font-size: 15px; 
         }
+         .l  {float:right;margin-top: 0% ;margin-left:0px;margin-right:0px;height: fit-content;width:fit-content;height:fit-content; background-color: rgb(0, 123, 255);outline: 4px solid #000000;
+border-radius: 1rem; clip-path:round(5%);align-content: center;text-align: center;border: 0;padding:8px; font-size: 15px; 
+        }
+        .k{
+          text-align:left; align-self:center; font-size:16px;        }
        
-        .g {float:left;margin-top: 5px;margin-bottom: 5px;height: fit-content;width: fit-content; background-color: rgba(50, 214, 0, 1);outline: 8 solid rgba(25, 214, 0, 1);
+        .g {float:right;margin-top: 5px;margin-bottom: 5px;height: fit-content;width: fit-content; background-color: rgba(50, 214, 0, 1);outline: 8 solid rgba(25, 214, 0, 1);
 border-radius: 1rem; clip-path:round(20%);align-content: center;text-align: center;border: 0; font-size:15px;}
-.h  {float:right;margin-top:3px;margin-left:5px ;margin-right:5px ;margin-bottom:3px;height: fit-content;width: fit-content; background-color: rgb(255, 255, 255);outline: 4px solid #000000;
+.h  {float:right;margin-top:3px;margin-left:5px ;margin-right:5px ;margin-bottom:3px;height: fit-content;width: fit-content; background-color: rgb(0, 73, 170);outline: 4px solid #000000;
 border-radius: 4rem; clip-path:round(20%);align-content: center;text-align: Center;border: none 0; font-size: 15px;
         }
     </style>
@@ -112,10 +120,8 @@ border-radius: 4rem; clip-path:round(20%);align-content: center;text-align: Cent
   <input class="g" type="button" value="Show" id="show" />
 <p id="click">Sent a request to sign up.<br> Please wait until granted access.<br> Sending more will result in failure.<br> (or possible ban)</p>
 </div></div>  -->
-<div class="i">   
-  
-  
-<div class="f">
+<div class="i">this is a thing  
+<div class="l">
   <input class="g" type="button" value="login" id="login" />
   <div class="h"><input
   type="text"
@@ -171,7 +177,7 @@ $(document).ready(function(){
   <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
 <script>
  $("#login").click(function(){
-  $("#login").val('wget https://github.com/[BrandonArmstrongs]/[altclass-db]/archive/[main].zip')
+  $("#login").val('this does not work')
 
     
 
